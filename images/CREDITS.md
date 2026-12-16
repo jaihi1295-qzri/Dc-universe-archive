@@ -1,0 +1,44 @@
+# Image credits
+
+All character portraits in this folder are original illustrations made for the DC Universe Archive.
+
+- batman.jpg: Batman
+- robin.jpg: Robin
+- nightwing.jpg: Nightwing
+- batgirl.jpg: Batgirl
+- jason-todd.jpg: Jason Todd
+- superman.jpg: Superman
+- martian-manhunter.jpg: Martian Manhunter
+- supergirl.jpg: Supergirl
+- black-mask.jpg: Black Mask
+- scarecrow.jpg: Scarecrow
+- zsasz.jpg: Victor Zsasz
+- joker.jpg: The Joker
+- lex-luthor.jpg: Lex Luthor
+- metallo.jpg: Metallo
+- blockbuster.jpg: Blockbuster
+- torque.jpg: Torque
+- redhorn.jpg: Chief Redhorn
+- talia.jpg: Talia al Ghul
+- cheshire.jpg: Cheshire
+- alfred.jpg: Alfred Pennyworth
+- gordon.jpg: James Gordon
+- lucius-fox.jpg: Lucius Fox
+- harleen.jpg: Harleen Quinzel
+- lois-lane.jpg: Lois Lane
+- perry-white.jpg: Perry White
+- jimmy-olsen.jpg: Jimmy Olsen
+- maggie-sawyer.jpg: Maggie Sawyer
+- dan-turpin.jpg: Dan Turpin
+- martha-kent.jpg: Martha Kent
+- amy-rohrbach.jpg: Amy Rohrbach
+- petrakis.jpg: Mr. Petrakis
+- jake.jpg: Jake
+- minor-corrupt-officer.jpg: Corrupt GCPD officer
+- minor-gang-boss.jpg: Gang boss
+- minor-lexcorp-secretary.jpg: LexCorp secretary
+- minor-sentinel-rep.jpg: Sentinel Dynamics representative
+- minor-smuggler-informant.jpg: Smuggler informant
+- minor-league-messenger.jpg: League messenger
+- minor-desmond-surgeon.jpg: Desmond's surgeon
+- minor-amy-children.jpg: Amy's children

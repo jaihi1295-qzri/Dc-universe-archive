@@ -10,6 +10,7 @@ All character portraits in this folder are original illustrations made for the D
 - superman.jpg: Superman
 - martian-manhunter.jpg: Martian Manhunter
 - supergirl.jpg: Supergirl
+- supergirl-pod.jpg: Kryptonian girl (Kara Zor-El at pod arrival)
 - wonder-woman.jpg: Wonder Woman
 - john-stewart.jpg: John Stewart
 - black-mask.jpg: Black Mask

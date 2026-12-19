@@ -10,6 +10,7 @@ All character portraits in this folder are original illustrations made for the D
 - superman.jpg: Superman
 - martian-manhunter.jpg: Martian Manhunter
 - supergirl.jpg: Supergirl
+- wonder-woman.jpg: Wonder Woman
 - black-mask.jpg: Black Mask
 - scarecrow.jpg: Scarecrow
 - zsasz.jpg: Victor Zsasz
@@ -21,6 +22,8 @@ All character portraits in this folder are original illustrations made for the D
 - redhorn.jpg: Chief Redhorn
 - talia.jpg: Talia al Ghul
 - cheshire.jpg: Cheshire
+- cheetah.jpg: Cheetah
+- veronica-cale.jpg: Veronica Cale
 - alfred.jpg: Alfred Pennyworth
 - gordon.jpg: James Gordon
 - lucius-fox.jpg: Lucius Fox
@@ -34,6 +37,10 @@ All character portraits in this folder are original illustrations made for the D
 - amy-rohrbach.jpg: Amy Rohrbach
 - petrakis.jpg: Mr. Petrakis
 - jake.jpg: Jake
+- steve-trevor.jpg: Steve Trevor
+- etta-candy.jpg: Etta Candy
+- hippolyta.jpg: Queen Hippolyta
+- donna-troy.jpg: Donna Troy
 - minor-corrupt-officer.jpg: Corrupt GCPD officer
 - minor-gang-boss.jpg: Gang boss
 - minor-lexcorp-secretary.jpg: LexCorp secretary

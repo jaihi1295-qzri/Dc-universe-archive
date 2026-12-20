@@ -44,6 +44,8 @@ All character portraits in this folder are original illustrations made for the D
 - mirror-master.jpg: Mirror Master
 - malcolm-merlyn.jpg: Malcolm Merlyn
 - brick.jpg: Brick
+- vandal-savage.jpg: Vandal Savage
+- ras-al-ghul.jpg: Ra's al Ghul
 - alfred.jpg: Alfred Pennyworth
 - gordon.jpg: James Gordon
 - lucius-fox.jpg: Lucius Fox

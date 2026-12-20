@@ -21,6 +21,7 @@ All character portraits in this folder are original illustrations made for the D
 - flash.jpg: The Flash
 - green-arrow.jpg: Green Arrow
 - black-canary.jpg: Black Canary
+- roy-harper.jpg: Roy Harper
 - black-mask.jpg: Black Mask
 - scarecrow.jpg: Scarecrow
 - zsasz.jpg: Victor Zsasz
@@ -41,6 +42,8 @@ All character portraits in this folder are original illustrations made for the D
 - captain-cold.jpg: Captain Cold
 - heat-wave.jpg: Heat Wave
 - mirror-master.jpg: Mirror Master
+- malcolm-merlyn.jpg: Malcolm Merlyn
+- brick.jpg: Brick
 - alfred.jpg: Alfred Pennyworth
 - gordon.jpg: James Gordon
 - lucius-fox.jpg: Lucius Fox
@@ -67,6 +70,9 @@ All character portraits in this folder are original illustrations made for the D
 - henry-allen.jpg: Henry Allen
 - darryl-frye.jpg: Captain Darryl Frye
 - patty-spivot.jpg: Patty Spivot
+- john-diggle.jpg: John Diggle
+- quentin-lance.jpg: Quentin Lance
+- wildcat.jpg: Wildcat
 - minor-corrupt-officer.jpg: Corrupt GCPD officer
 - minor-gang-boss.jpg: Gang boss
 - minor-lexcorp-secretary.jpg: LexCorp secretary

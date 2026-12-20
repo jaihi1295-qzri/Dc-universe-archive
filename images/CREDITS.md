@@ -18,6 +18,9 @@ All character portraits in this folder are original illustrations made for the D
 - katma-tui.jpg: Katma Tui
 - tomar-re.jpg: Tomar-Re
 - salaak.jpg: Salaak
+- flash.jpg: The Flash
+- green-arrow.jpg: Green Arrow
+- black-canary.jpg: Black Canary
 - black-mask.jpg: Black Mask
 - scarecrow.jpg: Scarecrow
 - zsasz.jpg: Victor Zsasz
@@ -35,6 +38,9 @@ All character portraits in this folder are original illustrations made for the D
 - wade-eiling.jpg: General Wade Eiling
 - sinestro.jpg: Thaal Sinestro
 - brainiac.jpg: Brainiac
+- captain-cold.jpg: Captain Cold
+- heat-wave.jpg: Heat Wave
+- mirror-master.jpg: Mirror Master
 - alfred.jpg: Alfred Pennyworth
 - gordon.jpg: James Gordon
 - lucius-fox.jpg: Lucius Fox
@@ -56,6 +62,11 @@ All character portraits in this folder are original illustrations made for the D
 - khym.jpg: K'hym
 - shirley-stewart.jpg: Shirley Stewart
 - ganthet.jpg: Ganthet
+- iris-west.jpg: Iris West
+- wally-west.jpg: Wally West
+- henry-allen.jpg: Henry Allen
+- darryl-frye.jpg: Captain Darryl Frye
+- patty-spivot.jpg: Patty Spivot
 - minor-corrupt-officer.jpg: Corrupt GCPD officer
 - minor-gang-boss.jpg: Gang boss
 - minor-lexcorp-secretary.jpg: LexCorp secretary

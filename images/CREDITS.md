@@ -13,6 +13,11 @@ All character portraits in this folder are original illustrations made for the D
 - supergirl-pod.jpg: Kryptonian girl (Kara Zor-El at pod arrival)
 - wonder-woman.jpg: Wonder Woman
 - john-stewart.jpg: John Stewart
+- hal-jordan.jpg: Hal Jordan
+- kilowog.jpg: Kilowog
+- katma-tui.jpg: Katma Tui
+- tomar-re.jpg: Tomar-Re
+- salaak.jpg: Salaak
 - black-mask.jpg: Black Mask
 - scarecrow.jpg: Scarecrow
 - zsasz.jpg: Victor Zsasz
@@ -28,6 +33,8 @@ All character portraits in this folder are original illustrations made for the D
 - veronica-cale.jpg: Veronica Cale
 - maalefaak.jpg: Ma'alefa'ak
 - wade-eiling.jpg: General Wade Eiling
+- sinestro.jpg: Thaal Sinestro
+- brainiac.jpg: Brainiac
 - alfred.jpg: Alfred Pennyworth
 - gordon.jpg: James Gordon
 - lucius-fox.jpg: Lucius Fox
@@ -47,6 +54,8 @@ All character portraits in this folder are original illustrations made for the D
 - donna-troy.jpg: Donna Troy
 - myriah.jpg: M'yri'ah
 - khym.jpg: K'hym
+- shirley-stewart.jpg: Shirley Stewart
+- ganthet.jpg: Ganthet
 - minor-corrupt-officer.jpg: Corrupt GCPD officer
 - minor-gang-boss.jpg: Gang boss
 - minor-lexcorp-secretary.jpg: LexCorp secretary

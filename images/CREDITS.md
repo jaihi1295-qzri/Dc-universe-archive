@@ -13,6 +13,7 @@ Production posters are original illustrations made for this archive:
 - poster-the-flash.jpg: The Flash: Outrunning Yesterday
 - poster-green-arrow-black-canary.jpg: Green Arrow & Black Canary: Season 1
 - poster-justice-league.jpg: Justice League: United
+- poster-batman-son-of-the-demon.jpg: Batman: Son of the Demon
 
 - batman.jpg: Batman
 - robin.jpg: Robin
@@ -95,3 +96,15 @@ Production posters are original illustrations made for this archive:
 - minor-league-messenger.jpg: League messenger
 - minor-desmond-surgeon.jpg: Desmond's surgeon
 - minor-amy-children.jpg: Amy's children
+- damian-wayne.jpg: Damian Wayne
+- catwoman.jpg: Catwoman
+- deathstroke.jpg: Deathstroke
+- red-hood-silhouette.jpg: Red Hood silhouette (unidentified figure)
+- sotd-batman.jpg: Batman (Batman: Son of the Demon)
+- sotd-robin.jpg: Robin (Batman: Son of the Demon)
+- sotd-nightwing.jpg: Nightwing (Batman: Son of the Demon)
+- sotd-batgirl.jpg: Batgirl (Batman: Son of the Demon)
+- sotd-alfred.jpg: Alfred Pennyworth (Batman: Son of the Demon)
+- sotd-gordon.jpg: James Gordon (Batman: Son of the Demon)
+- sotd-talia.jpg: Talia al Ghul (Batman: Son of the Demon)
+- sotd-ras-al-ghul.jpg: Ra's al Ghul (Batman: Son of the Demon)

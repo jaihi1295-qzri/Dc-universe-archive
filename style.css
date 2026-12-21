@@ -70,11 +70,11 @@ ol.scenes li::before{content:attr(value);position:absolute;left:0;top:6px;width:
 .charart h2{clear:both}
 .clear{clear:both}
 /* cards / tables */
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;margin:14px 0}
-.card{display:flex;gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:12px;color:var(--text)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:16px;margin:14px 0}
+.card{display:flex;gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:12px;color:var(--text);align-items:flex-start}
 .card:hover{border-color:var(--accent);text-decoration:none}
-.cardimg{width:72px;height:96px;flex:none;object-fit:cover;border-radius:4px}
-.cardtext{display:flex;flex-direction:column;gap:4px}
+.cardimg{width:150px;height:200px;flex:none;object-fit:cover;border-radius:4px;background:#1f2430}
+.cardtext{display:flex;flex-direction:column;gap:4px;min-width:0}
 .card strong{font-family:var(--serif);font-size:18px;font-weight:normal}
 .card .muted{font-size:13.5px;line-height:1.45}
 .links li{margin:4px 0}
@@ -99,6 +99,8 @@ table.wikitable{border-collapse:collapse;width:100%;font-size:14.5px;margin:10px
   .infobox{float:none;width:100%;max-width:360px;margin:10px auto 16px}
   .ibimg{width:62%;margin:0 auto}
   .castgrid{grid-template-columns:1fr}
+  .cards{grid-template-columns:1fr}
+  .cardimg{width:120px;height:160px}
   ol.scenes li{padding-left:32px}
   ol.scenes li::before{width:22px}
   .results{max-height:60vh}

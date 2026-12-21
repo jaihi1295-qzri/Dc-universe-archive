@@ -2,6 +2,18 @@
 
 All character portraits in this folder are original illustrations made for the DC Universe Archive.
 
+Production posters are original illustrations made for this archive:
+
+- poster-batman.jpg: Batman: Behind the Mask
+- poster-superman.jpg: Superman: Heart of Steel
+- poster-nightwing.jpg: Nightwing: Season 1
+- poster-wonder-woman.jpg: Wonder Woman: Goddess of Truth
+- poster-martian-manhunter.jpg: Martian Manhunter: Season 1
+- poster-green-lantern.jpg: Green Lantern: Sector 2814
+- poster-the-flash.jpg: The Flash: Outrunning Yesterday
+- poster-green-arrow-black-canary.jpg: Green Arrow & Black Canary: Season 1
+- poster-justice-league.jpg: Justice League: United
+
 - batman.jpg: Batman
 - robin.jpg: Robin
 - nightwing.jpg: Nightwing

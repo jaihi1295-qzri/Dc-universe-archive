@@ -49,4 +49,21 @@
     if (!box.contains(ev.target) && ev.target !== input) box.hidden = true;
   });
   input.addEventListener('keydown', function(ev){ if (ev.key === 'Escape') { box.hidden = true; input.blur(); } });
+  var tabs = document.querySelectorAll('.phasetab');
+  if (tabs.length) {
+    function applyPhase(phase){
+      tabs.forEach(function(tab){
+        tab.setAttribute('aria-pressed', tab.getAttribute('data-phase') === phase ? 'true' : 'false');
+      });
+      document.querySelectorAll('[data-phase]').forEach(function(el){
+        if (el.classList.contains('phasetab')) return;
+        var match = phase === 'all' || el.getAttribute('data-phase') === phase;
+        el.hidden = !match;
+      });
+    }
+    tabs.forEach(function(tab){
+      tab.addEventListener('click', function(){ applyPhase(tab.getAttribute('data-phase')); });
+    });
+    applyPhase('all');
+  }
 })();

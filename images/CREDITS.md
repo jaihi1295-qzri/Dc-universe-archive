@@ -14,6 +14,7 @@ Production posters are original illustrations made for this archive:
 - poster-green-arrow-black-canary.jpg: Green Arrow & Black Canary: Season 1
 - poster-justice-league.jpg: Justice League: United
 - poster-batman-son-of-the-demon.jpg: Batman: Son of the Demon
+- poster-aquaman-tides-of-xebel.jpg: Aquaman: Tides of Xebel
 
 - batman.jpg: Batman
 - robin.jpg: Robin
@@ -108,3 +109,13 @@ Production posters are original illustrations made for this archive:
 - sotd-gordon.jpg: James Gordon (Batman: Son of the Demon)
 - sotd-talia.jpg: Talia al Ghul (Batman: Son of the Demon)
 - sotd-ras-al-ghul.jpg: Ra's al Ghul (Batman: Son of the Demon)
+- aquaman.jpg: Arthur Curry / Aquaman
+- mera.jpg: Mera
+- tempest.jpg: Garth / Tempest
+- aqualad.jpg: Kaldur'ahm / Aqualad
+- vulko.jpg: Nuidis Vulko
+- commander-murk.jpg: Commander Murk
+- thomas-curry.jpg: Thomas Curry
+- siren.jpg: Siren / Hila
+- king-nereus.jpg: King Nereus of Xebel
+- aquaman-tim-drake.jpg: Tim Drake (Aquaman: Tides of Xebel)

@@ -15,6 +15,7 @@ Production posters are original illustrations made for this archive:
 - poster-justice-league.jpg: Justice League: United
 - poster-batman-son-of-the-demon.jpg: Batman: Son of the Demon
 - poster-aquaman-tides-of-xebel.jpg: Aquaman: Tides of Xebel
+- poster-superman-last-sons-of-krypton.jpg: Superman: Last Sons of Krypton
 
 - batman.jpg: Batman
 - robin.jpg: Robin
@@ -119,3 +120,18 @@ Production posters are original illustrations made for this archive:
 - siren.jpg: Siren / Hila
 - king-nereus.jpg: King Nereus of Xebel
 - aquaman-tim-drake.jpg: Tim Drake (Aquaman: Tides of Xebel)
+- general-zod.jpg: General Dru-Zod
+- faora-ul.jpg: Faora-Ul
+- non.jpg: Non
+- jor-el.jpg: Jor-El (AI Hologram)
+- lsok-superman.jpg: Superman (Superman: Last Sons of Krypton)
+- lsok-supergirl.jpg: Supergirl (Superman: Last Sons of Krypton)
+- lsok-lois-lane.jpg: Lois Lane (Superman: Last Sons of Krypton)
+- lsok-jimmy-olsen.jpg: Jimmy Olsen (Superman: Last Sons of Krypton)
+- lsok-perry-white.jpg: Perry White (Superman: Last Sons of Krypton)
+- lsok-martha-kent.jpg: Martha Kent (Superman: Last Sons of Krypton)
+- lsok-maggie-sawyer.jpg: Maggie Sawyer (Superman: Last Sons of Krypton)
+- lsok-dan-turpin.jpg: Dan Turpin (Superman: Last Sons of Krypton)
+- lsok-lex-luthor.jpg: Lex Luthor (Superman: Last Sons of Krypton)
+- lsok-hal-jordan.jpg: Hal Jordan (Superman: Last Sons of Krypton)
+- lsok-sinestro.jpg: Sinestro (Superman: Last Sons of Krypton)

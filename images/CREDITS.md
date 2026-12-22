@@ -16,6 +16,7 @@ Production posters are original illustrations made for this archive:
 - poster-batman-son-of-the-demon.jpg: Batman: Son of the Demon
 - poster-aquaman-tides-of-xebel.jpg: Aquaman: Tides of Xebel
 - poster-superman-last-sons-of-krypton.jpg: Superman: Last Sons of Krypton
+- poster-green-lantern-hal-jordan.jpg: Green Lantern: Hal Jordan
 
 - batman.jpg: Batman
 - robin.jpg: Robin
@@ -135,3 +136,13 @@ Production posters are original illustrations made for this archive:
 - lsok-lex-luthor.jpg: Lex Luthor (Superman: Last Sons of Krypton)
 - lsok-hal-jordan.jpg: Hal Jordan (Superman: Last Sons of Krypton)
 - lsok-sinestro.jpg: Sinestro (Superman: Last Sons of Krypton)
+- starfire.jpg: Starfire / Koriand'r
+- blackfire.jpg: Blackfire / Komand'r
+- arkillo.jpg: Arkillo
+- glhj-carol-ferris.jpg: Carol Ferris
+- glhj-hal-jordan.jpg: Hal Jordan (Green Lantern: Hal Jordan)
+- glhj-john-stewart.jpg: John Stewart (Green Lantern: Hal Jordan)
+- glhj-kilowog.jpg: Kilowog (Green Lantern: Hal Jordan)
+- glhj-sinestro.jpg: Sinestro (Green Lantern: Hal Jordan)
+- glhj-tomar-re.jpg: Tomar-Re (Green Lantern: Hal Jordan)
+- glhj-nightwing.jpg: Nightwing (Green Lantern: Hal Jordan)

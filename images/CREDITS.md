@@ -188,3 +188,13 @@ Production posters are original illustrations made for this archive:
 - gizmo.jpg: Gizmo
 - match.jpg: Match (Subject 12)
 - tt1-deathstroke.jpg: Deathstroke / Slade Wilson (Teen Titans: Season 1)
+- poster-zatanna-shadowcrest.jpg: Zatanna: Shadowcrest (poster)
+- zatanna.jpg: Zatanna Zatara
+- john-constantine.jpg: John Constantine
+- zs-batman.jpg: Batman / Bruce Wayne (Zatanna: Shadowcrest)
+- raven.jpg: Raven / Rachel Roth
+- giovanni-zatara.jpg: Giovanni Zatara
+- mikey-dowling.jpg: Mikey Dowling
+- brother-night.jpg: Brother Night
+- ember.jpg: Ember
+- fuseli.jpg: Fuseli

@@ -18,6 +18,7 @@ Production posters are original illustrations made for this archive:
 - poster-superman-last-sons-of-krypton.jpg: Superman: Last Sons of Krypton
 - poster-green-lantern-hal-jordan.jpg: Green Lantern: Hal Jordan
 - poster-the-flash-mind-over-matter.jpg: The Flash: Mind Over Matter poster
+- poster-wonder-woman-drums-of-war.jpg: Wonder Woman: Drums of War poster
 
 - batman.jpg: Batman
 - robin.jpg: Robin
@@ -161,3 +162,12 @@ Production posters are original illustrations made for this archive:
 - mom-patty-spivot.jpg: Patty Spivot (The Flash: Mind Over Matter)
 - mom-darryl-frye.jpg: Captain Darryl Frye (The Flash: Mind Over Matter)
 - king-solovar.jpg: King Solovar
+- dow-wonder-woman.jpg: Wonder Woman (Wonder Woman: Drums of War)
+- dow-wonder-girl.jpg: Wonder Girl / Donna Troy (Wonder Woman: Drums of War)
+- dow-mera.jpg: Mera (Wonder Woman: Drums of War)
+- artemis.jpg: Artemis of Bana-Mighdall
+- ares.jpg: Ares / Undersecretary Marcus Vance
+- circe.jpg: Circe
+- dow-steve-trevor.jpg: Steve Trevor (Wonder Woman: Drums of War)
+- dow-etta-candy.jpg: Etta Candy (Wonder Woman: Drums of War)
+- dow-hippolyta.jpg: Queen Hippolyta (Wonder Woman: Drums of War)

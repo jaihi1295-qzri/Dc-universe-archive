@@ -171,3 +171,20 @@ Production posters are original illustrations made for this archive:
 - dow-steve-trevor.jpg: Steve Trevor (Wonder Woman: Drums of War)
 - dow-etta-candy.jpg: Etta Candy (Wonder Woman: Drums of War)
 - dow-hippolyta.jpg: Queen Hippolyta (Wonder Woman: Drums of War)
+- poster-teen-titans-season-1.jpg: Teen Titans: Season 1 (poster)
+- tt1-red-robin.jpg: Red Robin / Tim Drake (Teen Titans: Season 1)
+- tt1-aqualad.jpg: Aqualad / Kaldur'ahm (Teen Titans: Season 1)
+- tt1-kid-flash.jpg: Kid Flash / Wally West (Teen Titans: Season 1)
+- tt1-wonder-girl.jpg: Wonder Girl / Donna Troy (Teen Titans: Season 1)
+- tt1-speedy.jpg: Speedy / Roy Harper (Teen Titans: Season 1)
+- tt1-supergirl.jpg: Supergirl / Kara Zor-El (Teen Titans: Season 1)
+- tt1-nightwing.jpg: Nightwing / Dick Grayson (Teen Titans: Season 1)
+- guardian.jpg: Guardian / Jim Harper
+- mercy-graves.jpg: Mercy Graves
+- dabney-donovan.jpg: Dr. Dabney Donovan
+- psimon.jpg: Psimon
+- mammoth.jpg: Mammoth
+- shimmer.jpg: Shimmer
+- gizmo.jpg: Gizmo
+- match.jpg: Match (Subject 12)
+- tt1-deathstroke.jpg: Deathstroke / Slade Wilson (Teen Titans: Season 1)

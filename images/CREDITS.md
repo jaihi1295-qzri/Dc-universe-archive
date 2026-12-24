@@ -198,3 +198,17 @@ Production posters are original illustrations made for this archive:
 - brother-night.jpg: Brother Night
 - ember.jpg: Ember
 - fuseli.jpg: Fuseli
+- poster-titans-outcasts.jpg: Titans: Outcasts (poster)
+- to-nightwing.jpg: Nightwing / Dick Grayson (Titans: Outcasts)
+- to-starfire.jpg: Starfire / Koriand'r (Titans: Outcasts)
+- to-tempest.jpg: Tempest / Garth (Titans: Outcasts)
+- to-cyborg.jpg: Cyborg / Victor Stone (Titans: Outcasts)
+- to-raven.jpg: Raven / Rachel Roth (Titans: Outcasts)
+- beast-boy.jpg: Beast Boy / Garfield Logan
+- to-zatanna.jpg: Zatanna Zatara (Titans: Outcasts)
+- to-green-lantern.jpg: Green Lantern / John Stewart (Titans: Outcasts)
+- to-batgirl.jpg: Batgirl / Barbara Gordon (Titans: Outcasts)
+- the-brain.jpg: The Brain
+- monsieur-mallah.jpg: Monsieur Mallah
+- madame-rouge.jpg: Madame Rouge
+- doom-patrol.jpg: The Doom Patrol

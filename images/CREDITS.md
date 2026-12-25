@@ -199,6 +199,7 @@ Production posters are original illustrations made for this archive:
 - ember.jpg: Ember
 - fuseli.jpg: Fuseli
 - poster-titans-outcasts.jpg: Titans: Outcasts (poster)
+- poster-green-arrow-and-black-canary-season-2.jpg: Green Arrow & Black Canary: Season 2 (poster)
 - to-nightwing.jpg: Nightwing / Dick Grayson (Titans: Outcasts)
 - to-starfire.jpg: Starfire / Koriand'r (Titans: Outcasts)
 - to-tempest.jpg: Tempest / Garth (Titans: Outcasts)
@@ -212,3 +213,11 @@ Production posters are original illustrations made for this archive:
 - monsieur-mallah.jpg: Monsieur Mallah
 - madame-rouge.jpg: Madame Rouge
 - doom-patrol.jpg: The Doom Patrol
+- gabc2-green-arrow.jpg: Oliver Queen / Green Arrow (Green Arrow & Black Canary: Season 2)
+- gabc2-black-canary.jpg: Dinah Lance / Black Canary (Green Arrow & Black Canary: Season 2)
+- gabc2-john-diggle.jpg: John Diggle (Green Arrow & Black Canary: Season 2)
+- gabc2-quentin-lance.jpg: Detective Quentin Lance (Green Arrow & Black Canary: Season 2)
+- gabc2-wildcat.jpg: Ted Grant / Wildcat (Green Arrow & Black Canary: Season 2)
+- prometheus.jpg: Prometheus
+- china-white.jpg: China White (Chien Na Wei)
+- electrocutioner.jpg: Electrocutioner (Lester Buchinsky)

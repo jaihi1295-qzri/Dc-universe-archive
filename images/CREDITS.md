@@ -273,3 +273,15 @@ Production posters are original illustrations made for this archive:
 - obd-black-mask.jpg: Black Mask (Batman: One Bad Day)
 - obd-talia-al-ghul.jpg: Talia al Ghul (Batman: One Bad Day)
 - obd-jeannie.jpg: Jeannie
+- poster-constantine-season-1.jpg: Constantine: Season 1 (poster)
+- con-john-constantine.jpg: John Constantine (Constantine: Season 1)
+- con-zatanna.jpg: Zatanna Zatara (Constantine: Season 1)
+- con-batman.jpg: Batman (Constantine: Season 1)
+- con-detective-chimp.jpg: Detective Chimp (Constantine: Season 1)
+- con-deadman.jpg: Deadman (Constantine: Season 1)
+- con-jason-blood.jpg: Jason Blood (Constantine: Season 1)
+- con-madame-xanadu.jpg: Madame Xanadu (Constantine: Season 1)
+- con-etrigan.jpg: Etrigan (Constantine: Season 1)
+- con-nergal.jpg: Nergal
+- con-astra-logue.jpg: Astra Logue
+- con-spectre.jpg: The Spectre

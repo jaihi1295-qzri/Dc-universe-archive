@@ -296,3 +296,16 @@ Production posters are original illustrations made for this archive:
 - sww-sinestro.jpg: Sinestro (Superman: Warworld)
 - sww-mongul.jpg: Mongul
 - sww-draaga.jpg: Draaga
+- poster-aquaman-the-trench.jpg: Aquaman: The Trench (poster)
+- atr-aquaman.jpg: Aquaman (Aquaman: The Trench)
+- atr-mera.jpg: Mera (Aquaman: The Trench)
+- atr-vulko.jpg: Nuidis Vulko (Aquaman: The Trench)
+- atr-commander-murk.jpg: Commander Murk (Aquaman: The Trench)
+- atr-thomas-curry.jpg: Thomas Curry (Aquaman: The Trench)
+- atr-aqualad.jpg: Aqualad (Aquaman: The Trench)
+- atr-flash.jpg: The Flash (Aquaman: The Trench)
+- atr-atlan.jpg: Atlan, the Dead King
+- atr-trench.jpg: The Trench
+- atr-eli-hatch.jpg: Eli Hatch
+- atr-ressa.jpg: Ressa
+- atr-black-manta.jpg: Black Manta

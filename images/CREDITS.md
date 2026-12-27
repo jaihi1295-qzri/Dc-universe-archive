@@ -246,3 +246,17 @@ Production posters are original illustrations made for this archive:
 - detective-chimp.jpg: Detective Chimp
 - deadman.jpg: Deadman (Boston Brand)
 - jason-blood.jpg: Jason Blood / Etrigan
+- poster-green-lantern-willpower.jpg: Green Lantern: Willpower (poster)
+- glw-john-stewart.jpg: John Stewart (Green Lantern: Willpower)
+- glw-kilowog.jpg: Kilowog (Green Lantern: Willpower)
+- glw-soranik-natu.jpg: Soranik Natu
+- glw-martian-manhunter.jpg: Martian Manhunter (Green Lantern: Willpower)
+- glw-guardian.jpg: Guardian of the Universe (Green Lantern: Willpower)
+- glw-laira.jpg: Laira
+- glw-teo-vos.jpg: Teo Vos
+- glw-brik.jpg: Brik
+- glw-sela-mur.jpg: Sela Mur
+- glw-isamot-kol.jpg: Isamot Kol
+- glw-arkillo.jpg: Arkillo (Green Lantern: Willpower)
+- glw-hal-jordan.jpg: Hal Jordan (Green Lantern: Willpower)
+- glw-sinestro.jpg: Sinestro (Green Lantern: Willpower)

@@ -285,3 +285,14 @@ Production posters are original illustrations made for this archive:
 - con-nergal.jpg: Nergal
 - con-astra-logue.jpg: Astra Logue
 - con-spectre.jpg: The Spectre
+- poster-superman-warworld.jpg: Superman: Warworld (poster)
+- sww-superman.jpg: Superman (Superman: Warworld)
+- sww-lois-lane.jpg: Lois Lane (Superman: Warworld)
+- sww-supergirl.jpg: Supergirl (Superman: Warworld)
+- sww-john-stewart.jpg: John Stewart (Superman: Warworld)
+- sww-batman.jpg: Batman (Superman: Warworld)
+- sww-perry-white.jpg: Perry White (Superman: Warworld)
+- sww-jimmy-olsen.jpg: Jimmy Olsen (Superman: Warworld)
+- sww-sinestro.jpg: Sinestro (Superman: Warworld)
+- sww-mongul.jpg: Mongul
+- sww-draaga.jpg: Draaga

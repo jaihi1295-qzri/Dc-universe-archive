@@ -246,6 +246,7 @@ Production posters are original illustrations made for this archive:
 - detective-chimp.jpg: Detective Chimp
 - deadman.jpg: Deadman (Boston Brand)
 - jason-blood.jpg: Jason Blood / Etrigan
+- madame-xanadu.jpg: Madame Xanadu
 - poster-green-lantern-willpower.jpg: Green Lantern: Willpower (poster)
 - glw-john-stewart.jpg: John Stewart (Green Lantern: Willpower)
 - glw-kilowog.jpg: Kilowog (Green Lantern: Willpower)

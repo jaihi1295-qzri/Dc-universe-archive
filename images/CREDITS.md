@@ -325,3 +325,17 @@ Production posters are original illustrations made for this archive:
 - bop-crystal-brown.jpg: Crystal Brown
 - bop-franco-russo.jpg: Franco Russo
 - bop-cassandra-cain.jpg: Cassandra Cain
+- poster-justice-league-dark-wrath-of-the-spectre.jpg: Justice League Dark: Wrath of the Spectre (poster)
+- wos-spectre.jpg: The Spectre (Justice League Dark: Wrath of the Spectre)
+- wos-batman.jpg: Batman (Justice League Dark: Wrath of the Spectre)
+- wos-john-constantine.jpg: John Constantine (Justice League Dark: Wrath of the Spectre)
+- wos-zatanna.jpg: Zatanna Zatara (Justice League Dark: Wrath of the Spectre)
+- wos-detective-chimp.jpg: Detective Chimp (Justice League Dark: Wrath of the Spectre)
+- wos-deadman.jpg: Deadman (Justice League Dark: Wrath of the Spectre)
+- wos-jason-blood.jpg: Jason Blood (Justice League Dark: Wrath of the Spectre)
+- wos-etrigan.jpg: Etrigan (Justice League Dark: Wrath of the Spectre)
+- wos-madame-xanadu.jpg: Madame Xanadu (Justice League Dark: Wrath of the Spectre)
+- wos-gordon.jpg: James Gordon (Justice League Dark: Wrath of the Spectre)
+- wos-raven.jpg: Raven (Justice League Dark: Wrath of the Spectre)
+- wos-frank-kessler.jpg: Lieutenant Frank Kessler
+- wos-trigon.jpg: Trigon

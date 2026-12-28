@@ -309,3 +309,19 @@ Production posters are original illustrations made for this archive:
 - atr-eli-hatch.jpg: Eli Hatch
 - atr-ressa.jpg: Ressa
 - atr-black-manta.jpg: Black Manta
+- poster-birds-of-prey-season-1.jpg: Birds of Prey: Season 1 (poster)
+- bop-batgirl.jpg: Oracle (Barbara Gordon) (Birds of Prey: Season 1)
+- bop-black-canary.jpg: Black Canary (Birds of Prey: Season 1)
+- bop-jason-todd.jpg: Jason Todd / Red Hood (Birds of Prey: Season 1)
+- bop-batman.jpg: Batman (Birds of Prey: Season 1)
+- bop-gordon.jpg: James Gordon (Birds of Prey: Season 1)
+- bop-green-arrow.jpg: Green Arrow (Birds of Prey: Season 1)
+- bop-wonder-woman.jpg: Wonder Woman (Birds of Prey: Season 1)
+- bop-huntress.jpg: Huntress
+- bop-stephanie-brown.jpg: Stephanie Brown
+- bop-penguin.jpg: Penguin
+- bop-calculator.jpg: Calculator
+- bop-cluemaster.jpg: Cluemaster
+- bop-crystal-brown.jpg: Crystal Brown
+- bop-franco-russo.jpg: Franco Russo
+- bop-cassandra-cain.jpg: Cassandra Cain
